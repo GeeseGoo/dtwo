@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+ARCHITECTURE.md
+copilot-instructions.md
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Vite
+.vite/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env files
+.env
+.env.*.local
+
+# OS + editor
+.DS_Store
+.idea/
+.vscode/
+
+# Prisma / SQLite
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3

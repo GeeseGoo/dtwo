@@ -1,0 +1,22 @@
+version: "3.9"
+
+services:
+  api:
+    build: ./backend
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: 8080
+      DATABASE_URL: file:/data/settings.db
+    volumes:
+      - settings-data:/data
+
+  web:
+    build: ./frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - api
+
+volumes:
+  settings-data:

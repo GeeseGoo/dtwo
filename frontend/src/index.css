@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --font-sans: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --font-display: 'Fraunces', 'Times New Roman', serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  --bg: #f6efe4;
+  --canvas: #fdf7f0;
+  --surface: rgba(255, 255, 255, 0.9);
+  --surface-strong: rgba(255, 255, 255, 0.96);
+  --border: #e3d5c4;
+  --border-soft: #eddcca;
+  --text: #1f2937;
+  --muted: #8b6b55;
+  --muted-dark: #4a3326;
+  --accent: #ff6b3d;
+  --accent-soft: rgba(255, 107, 61, 0.35);
+  --success: #168f62;
+  --danger: #b42318;
+  --shadow: 0 25px 50px rgba(40, 25, 15, 0.14);
+  --shadow-soft: 0 12px 28px rgba(40, 25, 15, 0.08);
+
+  font-family: var(--font-sans);
+  color: var(--text);
+  background-color: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(circle at 20% 10%, rgba(255, 255, 255, 0.9), transparent 50%),
+    radial-gradient(circle at 90% 20%, rgba(255, 214, 186, 0.65), transparent 45%),
+    linear-gradient(135deg, #f9f2e7 0%, #f0e1cf 45%, #f5efe6 100%);
+  color: var(--text);
+}
+
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 24px 64px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+textarea,
+select,
+input {
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  background: var(--surface-strong);
+  color: var(--text);
+}
+
+textarea {
+  font-family: var(--font-mono);
+}
+
+textarea:focus,
+select:focus,
+input:focus {
+  outline: 2px solid rgba(255, 107, 61, 0.35);
+  border-color: var(--accent);
+}
