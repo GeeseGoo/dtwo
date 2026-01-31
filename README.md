@@ -11,6 +11,15 @@ docker compose up --build
 - UI: http://localhost:5173
 - API health: http://localhost:8080/health
 
+Requirements:
+- Docker Desktop (or another Docker daemon) must be installed and running.
+
+Stop containers:
+
+```bash
+docker compose down
+```
+
 ## Local development
 
 ### Backend
@@ -32,6 +41,22 @@ npm run dev
 ```
 
 The Vite dev server proxies `/api` to `http://localhost:8080`.
+
+## Testing
+
+Backend unit tests:
+
+```bash
+cd backend
+npm install
+npm test
+```
+
+Run tests using the Docker image (after a successful `docker compose up --build`):
+
+```bash
+docker compose run --rm api npm test
+```
 
 ## API quick reference
 
