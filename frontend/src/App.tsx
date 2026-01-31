@@ -26,10 +26,6 @@ const formatDate = (value: string) => {
   return date.toLocaleString()
 }
 
-const truncate = (value: string, max = 140) => {
-  if (value.length <= max) return value
-  return `${value.slice(0, max)}...`
-}
 
 async function readResponse<T>(response: Response): Promise<T | null> {
   const text = await response.text()
@@ -219,7 +215,7 @@ function App() {
   }
 
   const listItems = items.map((item, index) => {
-    const preview = truncate(JSON.stringify(item.data))
+    const preview = JSON.stringify(item.data, null, 2)
     const isSelected = item.id === selectedId
 
     return (

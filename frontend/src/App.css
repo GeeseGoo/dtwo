@@ -181,6 +181,12 @@
   border-radius: 12px;
   padding: 10px 12px;
   border: 1px solid var(--border-soft);
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 6;
+  -webkit-box-orient: vertical;
 }
 
 .editor-panel textarea {
